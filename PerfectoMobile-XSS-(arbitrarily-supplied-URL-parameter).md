@@ -1,3 +1,5 @@
+CVE-2017-6806
+
 > [Vendor of Product]
 > Perfectomobile
 
@@ -19,3 +21,6 @@
 > perfectomobile.company.com.
 > 
 > FIX: contact the vendor.
+
+> [Discoverer]
+> domenico curigliano (mantis le sin)
